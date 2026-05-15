@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Namma-Mistri</string>
+    <string name="tab_material_calc">Material Calc</string>
+    <string name="tab_team_diary">Team Diary</string>
+    <string name="tab_photos_rates">Photos &amp; Rates</string>
+    
+    <string name="calc_wall_thickness">Wall Thickness</string>
+    <string name="calc_4_inch">4 Inch (Half Brick)</string>
+    <string name="calc_9_inch">9 Inch (Full Brick)</string>
+    <string name="calc_length_ft">Length (feet)</string>
+    <string name="calc_height_ft">Height (feet)</string>
+    <string name="calc_button">CALCULATE</string>
+    <string name="calc_results">Results</string>
+    <string name="calc_bricks_req">Bricks Required:</string>
+    <string name="calc_cement_req">Cement (Bags):</string>
+    <string name="calc_sand_req">Sand (Loads):</string>
+    <string name="calc_est_cost">Estimated Cost:</string>
+    
+    <string name="diary_active_sites">Active Sites</string>
+    <string name="diary_add_site">Add New Site</string>
+    <string name="diary_site_name">Site Name</string>
+    <string name="diary_owner_name">Owner Name</string>
+    <string name="diary_laborers">Laborers at Site</string>
+    <string name="diary_add_laborer">Add Laborer</string>
+    <string name="diary_laborer_name">Laborer Name</string>
+    <string name="diary_daily_wage">Daily Wage (₹)</string>
+    <string name="diary_balance_due">Balance Due: ₹%s</string>
+    <string name="diary_log_attendance">Log Present</string>
+    <string name="diary_add_advance">Add Advance</string>
+    <string name="diary_advance_amount">Advance Amount (₹)</string>
+    <string name="diary_save">Save</string>
+    <string name="diary_cancel">Cancel</string>
+
+    <string name="rates_material_prices">Local Material Prices</string>
+    <string name="rates_cement_bag">Cement per Bag (₹)</string>
+    <string name="rates_brick_piece">Brick per Piece (₹)</string>
+    <string name="rates_sand_load">Sand per Load (₹)</string>
+    <string name="rates_update_rates">Update Rates</string>
+    <string name="rates_site_photos">Site Photos / Progress</string>
+    <string name="rates_capture_photo">Capture Photo</string>
+    <string name="rates_no_photos">No photos captured yet.</string>
+</resources>
